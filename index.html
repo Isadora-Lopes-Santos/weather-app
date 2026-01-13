@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/favicon" href="src/assets/img/icone.png" />
+
+  <title>Clima atual</title>
+  <link rel="stylesheet" href="./src/css/style.css" />
+</head>
+<body>
+
+  <div class="page">
+    <div class="card">
+      <h1>Previsão em Tempo Real 🌤️</h1>
+
+      <form id="weatherForm" class="search-form">
+        <input 
+          type="text" 
+          id="cityInput" 
+          placeholder="Digite o nome da cidade"
+          required
+        />
+        <button type="submit" id="buscar" class="btn">Buscar clima</button>
+        <div id="loader" class="hidden" aria-hidden="true" style="margin-top:8px;">Carregando...</div>
+      </form>
+
+      <div id="error" class="error hidden" role="status" aria-live="polite"></div>
+
+      <div id="result" class="result-card hidden" aria-live="polite">
+        <p id="cityName" class="result-line"></p>
+        <p id="temperature" class="result-line"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Inclua o módulo de cache antes do seu weather.js -->
+  <script src="./src/js/cacheWeather.js"></script>
+  <script src="./src/js/weather.js"></script>
+</body>
+</html>

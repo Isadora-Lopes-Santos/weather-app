@@ -1,0 +1,125 @@
+/* Reset simples */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Página centralizada */
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #0b3b70 0%, #00b3b3 100%);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  padding: 2rem;
+}
+
+/* Card (quadrado arredondado) */
+.card {
+  width: 520px;
+  max-width: calc(100% - 40px);
+  background: #fff;
+  border-radius: 14px;
+  border: 3px solid #222;
+  margin: 24px;
+  padding: 32px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+/* Título centralizado */
+.card-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+  text-align: center;
+  letter-spacing: 0.3px;
+  margin-bottom: 20px;
+  margin: 24px;
+}
+
+/* Form: input em cima, botão embaixo */
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 18px;
+  margin: 15px;
+}
+
+.search-form input[type="text"] {
+  width: 100%;
+  max-width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 2px solid #0f3f6d;
+  font-size: 16px;
+  outline: none;
+  margin: 15px;
+}
+
+.search-form input[type="text"]:focus {
+  box-shadow: 0 0 0 4px rgba(0,179,179,0.12);
+  border-color: #00b3b3;
+  margin: 15px;
+}
+
+.btn {
+  padding: 8px 22px;
+  border-radius: 8px;
+  background: #2a6fb2;
+  color: #fff;
+  border: 2px solid #0f3f6d;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Mensagem de erro */
+.error {
+  color: #a70000;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* Resultado: dentro de um quadrado com borda mais clara */
+.result-card {
+  border-radius: 10px;
+  border: 2px dashed #0b3b70;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  background: #fafafa;
+}
+
+/* Linhas do resultado (uma embaixo da outra) */
+.result-line {
+  font-size: 16px;
+  font-weight: 500;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Utility: esconde elementos */
+.hidden { display: none; }
+
+/* Responsividade simples */
+@media (max-width: 560px) {
+  .card { padding: 20px; }
+  .card-title { font-size: 22px; }
+}
+
+#cityName {
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+#temperature {
+  white-space: pre-line;
+  font-size: 16px;
+  font-weight: 500;
+  color: #000000;
+}
