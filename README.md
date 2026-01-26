@@ -101,9 +101,8 @@ node weather.js "São Paulo"
 
 ## 📚 Possíveis Melhorias Futuras
 
-* Exibir sensação térmica
 * Mostrar previsão para os próximos dias
-* Criar interface web (HTML + CSS)
+* Aprimorar interface web (HTML + CSS)
 * Separar o código em services e utils
 * Permitir busca por várias cidades
 
@@ -113,6 +112,3 @@ node weather.js "São Paulo"
 
 Projeto desenvolvido por Isadora para fins de estudo e prática com APIs, JavaScript e IA.
 
----
-
-✨ Sinta-se à vontade para clonar, modificar e evoluir este projeto!
